@@ -3,150 +3,163 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0d0f12">
+<meta name="theme-color" content="#FFFFFF">
 <meta name="robots" content="index, follow">
-<title>최춘삼 할배의 오늘의 픽 | 추천템 5선</title>
-<meta name="description" content="최춘삼 할배가 2026년 12월 18일 직접 고른 가성비 추천템 5선. 번호나 상품명으로 찾아서 쿠팡에서 바로 확인하세요.">
+<title>최춘삼 할배의 생활만물상 | 오늘의 특가 5선</title>
+<meta name="description" content="최춘삼 할배가 2026년 12월 18일 직접 고른 1~5만 원대 겨울 생활 특가 5선. 번호(#1~#5)나 상품명으로 찾아서 쿠팡에서 바로 확인하세요.">
 <style>
   :root {
-    --bg: #0d0f12;
-    --bg-soft: #14171c;
-    --card: #171b21;
-    --card-hi: #1d222a;
-    --line: #262c36;
-    --line-hi: #343c48;
-    --text: #f4f1ea;
-    --muted: #9aa3af;
-    --dim: #6d7683;
-    --accent: #ffb020;
-    --accent-2: #ff8a00;
-    --accent-ink: #1a1200;
-    --yt: #ff3b30;
-    --radius: 18px;
-    --maxw: 640px;
+    --bg: #EEF2F6;
+    --surface: #FFFFFF;
+    --surface-2: #F4F6F8;
+    --line: #E8ECF0;
+    --line-soft: #EEF1F5;
+    --text: #111827;
+    --text-2: #374151;
+    --muted: #6B7683;
+    --dim: #9AA3AE;
+    --blue: #0074E9;
+    --blue-dark: #005BC0;
+    --blue-tint: #E8F3FE;
+    --red: #E52528;
+    --red-tint: #FFF3F3;
+    --gold-tint: #FFF7E0;
+    --gold-ink: #5C4400;
+    --radius: 14px;
+    --maxw: 600px;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
   body {
     margin: 0;
-    background:
-      radial-gradient(900px 420px at 50% -140px, rgba(255,176,32,.16), transparent 70%),
-      radial-gradient(700px 380px at 100% 8%, rgba(255,138,0,.07), transparent 70%),
-      var(--bg);
+    background: var(--bg);
     color: var(--text);
-    font-family: "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    font-size: 16px;
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 15px;
     line-height: 1.5;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.015em;
     min-height: 100vh;
-    padding-bottom: env(safe-area-inset-bottom);
     word-break: keep-all;
+    -webkit-font-smoothing: antialiased;
   }
   a { color: inherit; }
   img { display: block; max-width: 100%; }
+  button { font: inherit; }
 
-  /* 쿠팡 파트너스 필수 고지 */
-  .notice {
-    position: relative;
-    z-index: 30;
-    background: rgba(255,176,32,.10);
-    border-bottom: 1px solid rgba(255,176,32,.22);
-    color: #ffe2ad;
-    font-size: 12px;
-    line-height: 1.45;
-    text-align: center;
-    padding: 9px 14px calc(9px + env(safe-area-inset-top, 0px));
-    padding-top: calc(9px + env(safe-area-inset-top, 0px));
-    letter-spacing: -0.015em;
-  }
-  .notice strong { color: var(--accent); font-weight: 700; }
-
-  .wrap {
+  .app {
     width: 100%;
     max-width: var(--maxw);
     margin: 0 auto;
-    padding: 0 16px;
+    background: var(--surface);
+    min-height: 100vh;
+    box-shadow: 0 0 60px rgba(17, 24, 39, .08);
+    padding-bottom: env(safe-area-inset-bottom);
   }
 
-  /* 헤더 */
-  header.hero {
-    padding: 22px 0 8px;
+  /* 쿠팡 파트너스 필수 고지 (상단 얇은 안내 바) */
+  .partner-bar {
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--line);
+    color: #5F6B7A;
+    font-size: 11px;
+    line-height: 1.4;
+    text-align: center;
+    padding: calc(7px + env(safe-area-inset-top, 0px)) 12px 7px;
+    letter-spacing: -0.015em;
+  }
+
+  /* 헤더 브랜드 바 */
+  .brand-bar {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 11px;
+    padding: 11px 16px 8px;
+    background: var(--surface);
   }
   .avatar {
     flex: 0 0 auto;
-    width: 68px;
-    height: 68px;
+    width: 44px;
+    height: 44px;
     border-radius: 50%;
     object-fit: cover;
-    border: 2px solid var(--accent);
-    box-shadow: 0 0 0 4px rgba(255,176,32,.14), 0 10px 24px rgba(0,0,0,.45);
-    background: #1b1f26;
+    background: var(--surface-2);
+    border: 2px solid var(--blue-tint);
+    box-shadow: 0 0 0 1px rgba(0, 116, 233, .18);
   }
-  .hero-text { min-width: 0; }
-  .eyebrow {
-    margin: 0 0 3px;
-    font-size: 12px;
+  .brand-text { min-width: 0; flex: 1 1 auto; }
+  .brand-kicker {
+    margin: 0 0 1px;
+    font-size: 10.5px;
     font-weight: 700;
-    color: var(--accent);
-    letter-spacing: 0.04em;
+    color: var(--blue);
+    letter-spacing: 0.02em;
   }
   h1 {
     margin: 0;
-    font-size: clamp(21px, 6.2vw, 26px);
-    line-height: 1.22;
+    font-size: 18px;
+    line-height: 1.25;
     font-weight: 800;
     letter-spacing: -0.03em;
-    color: #fffaf0;
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
-  .sub {
-    margin: 5px 0 0;
-    font-size: 13px;
-    color: var(--muted);
+  .brand-pill {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: var(--red-tint);
+    color: var(--red);
+    border: 1px solid #FFD5D6;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 5px 9px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .brand-pill::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--red);
   }
 
-  /* 검색 영역 */
-  .search-box {
+  /* 검색 + 카테고리 (스크롤 시 상단 고정) */
+  .sticky-nav {
     position: sticky;
     top: 0;
-    z-index: 20;
-    background: var(--bg);
-    padding: 12px 0 10px;
-    margin-top: 6px;
-    box-shadow: 0 12px 16px -8px rgba(13,15,18,.95);
+    z-index: 40;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line-soft);
+    padding: 4px 0 0;
   }
-  .search-box::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: -14px;
-    height: 14px;
-    background: linear-gradient(180deg, var(--bg), rgba(13,15,18,0));
-    pointer-events: none;
+  .sticky-nav.is-stuck {
+    box-shadow: 0 4px 14px rgba(17, 24, 39, .07);
   }
   .search-field {
     position: relative;
     display: flex;
     align-items: center;
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    box-shadow: 0 8px 22px rgba(0,0,0,.35);
-    transition: border-color .15s ease, box-shadow .15s ease;
+    margin: 4px 16px 0;
+    background: var(--surface-2);
+    border: 1.5px solid transparent;
+    border-radius: 11px;
+    transition: border-color .15s ease, background .15s ease, box-shadow .15s ease;
   }
   .search-field:focus-within {
-    border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgba(255,176,32,.16), 0 8px 22px rgba(0,0,0,.35);
+    background: var(--surface);
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(0, 116, 233, .13);
   }
-  .search-field svg {
+  .search-field .search-ico {
     position: absolute;
-    left: 14px;
-    width: 19px;
-    height: 19px;
-    color: var(--muted);
+    left: 12px;
+    width: 18px;
+    height: 18px;
+    color: var(--blue);
     pointer-events: none;
   }
   #search {
@@ -156,81 +169,204 @@
     outline: 0;
     color: var(--text);
     font: inherit;
-    font-size: 16px;
-    padding: 14px 46px 14px 42px;
-    border-radius: 16px;
+    font-size: 16px; /* iOS 확대 방지 */
+    padding: 10px 42px 10px 38px;
+    border-radius: 11px;
     -webkit-appearance: none;
     appearance: none;
   }
-  #search::placeholder { color: var(--dim); }
+  #search::placeholder { color: var(--dim); font-size: 13.5px; }
   #search::-webkit-search-cancel-button { display: none; }
   .clear-btn {
     position: absolute;
-    right: 8px;
-    width: 34px;
-    height: 34px;
+    right: 7px;
+    width: 28px;
+    height: 28px;
     display: none;
     align-items: center;
     justify-content: center;
-    background: var(--line);
+    background: #DDE3EA;
     border: 0;
     border-radius: 50%;
-    color: var(--text);
+    color: #4B5563;
     cursor: pointer;
-    font-size: 18px;
+    font-size: 16px;
     line-height: 1;
   }
   .clear-btn.show { display: flex; }
 
   .chips {
     display: flex;
-    gap: 8px;
+    gap: 7px;
     overflow-x: auto;
-    padding: 10px 0 2px;
+    padding: 9px 16px 11px;
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
   }
   .chips::-webkit-scrollbar { display: none; }
   .chip {
     flex: 0 0 auto;
-    background: var(--card);
+    background: var(--surface-2);
     border: 1px solid var(--line);
-    color: var(--muted);
-    font: inherit;
-    font-size: 13px;
+    color: #4B5563;
+    font-size: 12.5px;
     font-weight: 700;
-    padding: 7px 13px;
+    padding: 6px 13px;
     border-radius: 999px;
     cursor: pointer;
-    transition: background .15s ease, color .15s ease, border-color .15s ease;
+    white-space: nowrap;
+    transition: background .15s ease, color .15s ease, border-color .15s ease, box-shadow .15s ease;
+    -webkit-tap-highlight-color: transparent;
   }
   .chip[aria-pressed="true"] {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: var(--accent-ink);
+    background: var(--blue);
+    border-color: var(--blue);
+    color: #fff;
+    box-shadow: 0 3px 8px rgba(0, 116, 233, .28);
   }
 
-  .result-info {
+  main { padding: 0 16px 8px; }
+
+  /* 오늘의 베스트 픽 배너 */
+  .best-banner {
+    position: relative;
+    overflow: hidden;
     display: flex;
+    align-items: center;
     justify-content: space-between;
-    align-items: baseline;
-    margin: 6px 2px 10px;
-    font-size: 13px;
-    color: var(--muted);
+    gap: 12px;
+    margin-top: 14px;
+    padding: 17px 16px;
+    border-radius: 16px;
+    background: linear-gradient(120deg, #005BC0 0%, #0074E9 48%, #3EA8FF 100%);
+    color: #fff;
+    box-shadow: 0 8px 22px rgba(0, 116, 233, .22);
   }
-  .result-info b { color: var(--text); font-weight: 700; }
+  .best-banner::before {
+    content: "";
+    position: absolute;
+    right: -46px;
+    top: -60px;
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .13);
+    pointer-events: none;
+  }
+  .best-banner::after {
+    content: "";
+    position: absolute;
+    right: 66px;
+    bottom: -48px;
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .09);
+    pointer-events: none;
+  }
+  .best-copy { position: relative; z-index: 1; min-width: 0; }
+  .best-kicker {
+    display: inline-block;
+    background: rgba(255, 255, 255, .18);
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 999px;
+    padding: 3px 9px;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+    margin-bottom: 6px;
+  }
+  .best-copy h2 {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+  }
+  .best-copy p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, .9);
+    font-weight: 500;
+  }
+  .best-seal {
+    position: relative;
+    z-index: 1;
+    flex: 0 0 auto;
+    width: 62px;
+    height: 62px;
+    border-radius: 17px;
+    background: var(--red);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    transform: rotate(5deg);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, .22), inset 0 0 0 2px rgba(255, 255, 255, .28);
+  }
+  .best-seal span { font-size: 9.5px; font-weight: 800; letter-spacing: .05em; }
+  .best-seal b { font-size: 25px; font-weight: 900; margin-top: 2px; }
 
-  /* 상품 카드 */
-  .list { display: grid; gap: 12px; }
-  .card {
+  /* 섹션 헤더 */
+  .sec-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 20px 2px 11px;
+  }
+  .sec-head-left { min-width: 0; }
+  .sec-tag {
+    display: inline-block;
+    background: var(--blue-tint);
+    color: var(--blue);
+    font-size: 10.5px;
+    font-weight: 800;
+    padding: 2px 7px;
+    border-radius: 6px;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .sec-tag.hot { background: var(--red-tint); color: var(--red); }
+  .sec-head h2 {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.25;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--text);
+  }
+  .result-info {
+    flex: 0 0 auto;
+    font-size: 12px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .result-info b { color: var(--blue); font-weight: 800; }
+  .sec-note {
+    margin: -5px 2px 10px;
+    font-size: 11px;
+    color: var(--dim);
+  }
+
+  /* 2열 상품 그리드 */
+  .grid {
     display: grid;
-    grid-template-columns: 112px minmax(0, 1fr);
-    gap: 14px;
-    background: linear-gradient(180deg, var(--card-hi), var(--card));
-    border: 1px solid var(--line);
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 10px;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--surface);
+    border: 1px solid var(--line-soft);
     border-radius: var(--radius);
-    padding: 14px;
-    box-shadow: 0 12px 28px rgba(0,0,0,.28);
+    overflow: hidden;
+    box-shadow: 0 1px 6px rgba(17, 24, 39, .04);
     animation: rise .22s ease both;
   }
   @keyframes rise {
@@ -238,14 +374,13 @@
     to { opacity: 1; transform: none; }
   }
   .card[hidden] { display: none; }
+
   .thumb {
     position: relative;
-    width: 112px;
-    height: 112px;
-    border-radius: 14px;
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    background: var(--surface-2);
     overflow: hidden;
-    background: #22272f;
-    border: 1px solid var(--line);
   }
   .thumb img {
     width: 100%;
@@ -254,6 +389,41 @@
     transition: transform .25s ease;
   }
   .card:hover .thumb img { transform: scale(1.04); }
+  .rank {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 30px;
+    height: 22px;
+    padding: 0 7px;
+    border-radius: 8px;
+    background: var(--blue);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .22);
+  }
+  .tag {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 2;
+    font-size: 10.5px;
+    font-weight: 800;
+    line-height: 1;
+    color: #fff;
+    padding: 5px 7px;
+    border-radius: 999px;
+    white-space: nowrap;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .18);
+  }
+  .tag-red { background: var(--red); }
+  .tag-blue { background: var(--blue); }
   .thumb .fallback {
     position: absolute;
     inset: 0;
@@ -263,68 +433,77 @@
     font-size: 12px;
     color: var(--dim);
     text-align: center;
-    padding: 8px;
+    padding: 10px;
   }
   .thumb.broken img { display: none; }
   .thumb.broken .fallback { display: flex; }
 
-  .body { display: flex; flex-direction: column; min-width: 0; }
-  .row-top {
+  .card-body {
     display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 5px;
-  }
-  .rank {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 34px;
-    height: 24px;
-    padding: 0 9px;
-    border-radius: 999px;
-    background: linear-gradient(180deg, var(--accent), var(--accent-2));
-    color: var(--accent-ink);
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 0;
-    box-shadow: 0 4px 10px rgba(255,138,0,.25);
-  }
-  .tag {
-    font-size: 11px;
-    color: var(--muted);
-    background: rgba(255,255,255,.05);
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    padding: 2px 8px;
-    white-space: nowrap;
+    flex-direction: column;
+    flex: 1 1 auto;
+    padding: 9px 10px 10px;
+    min-width: 0;
   }
   .name {
     margin: 0;
-    font-size: 15.5px;
-    line-height: 1.38;
-    font-weight: 700;
-    color: #fbf7ee;
+    font-size: 13px;
+    line-height: 1.36;
+    font-weight: 600;
     letter-spacing: -0.02em;
+    color: #1A1F27;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 2.72em;
   }
-  .price-line {
+  /* 할배 한 줄 훅 (말풍선) */
+  .hook {
+    position: relative;
+    margin: 8px 0 0;
+    padding: 7px 8px;
+    background: var(--gold-tint);
+    border: 1px solid #F6E4AE;
+    border-radius: 9px;
+    color: var(--gold-ink);
+    font-size: 11.5px;
+    line-height: 1.38;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+  .hook::before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: 13px;
+    width: 9px;
+    height: 9px;
+    background: var(--gold-tint);
+    border-left: 1px solid #F6E4AE;
+    border-top: 1px solid #F6E4AE;
+    transform: rotate(45deg);
+    border-top-left-radius: 2px;
+  }
+  .price-row {
     display: flex;
     align-items: baseline;
-    gap: 4px;
-    margin-top: 6px;
+    gap: 2px;
+    margin-top: 9px;
   }
   .price {
-    font-size: 21px;
+    font-size: 18px;
     font-weight: 800;
-    color: var(--accent);
-    letter-spacing: -0.02em;
+    color: var(--red);
+    letter-spacing: -0.025em;
     font-variant-numeric: tabular-nums;
+    line-height: 1.15;
   }
-  .won { font-size: 14px; font-weight: 700; color: var(--accent); }
-  .price-note {
+  .won { font-size: 13px; font-weight: 800; color: var(--red); margin-left: 1px; }
+  .date-note {
     margin: 2px 0 10px;
-    font-size: 11px;
-    line-height: 1.35;
+    font-size: 10px;
+    line-height: 1.3;
     color: var(--dim);
   }
   .cta {
@@ -332,89 +511,218 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
+    gap: 3px;
     width: 100%;
-    min-height: 44px;
-    padding: 10px 12px;
-    border-radius: 12px;
-    background: linear-gradient(180deg, #ffbf3d, var(--accent-2));
-    color: var(--accent-ink);
-    font-size: 14.5px;
+    min-height: 36px;
+    padding: 8px 6px;
+    border-radius: 9px;
+    background: var(--blue);
+    color: #fff;
+    font-size: 12.5px;
     font-weight: 800;
     text-decoration: none;
-    letter-spacing: -0.01em;
-    box-shadow: 0 6px 16px rgba(255,138,0,.22);
-    transition: transform .12s ease, filter .12s ease;
+    letter-spacing: -0.015em;
+    white-space: nowrap;
+    box-shadow: 0 3px 8px rgba(0, 116, 233, .22);
+    transition: background .15s ease, transform .12s ease;
     -webkit-tap-highlight-color: transparent;
   }
-  .cta:hover { filter: brightness(1.05); }
+  .cta:hover { background: var(--blue-dark); }
   .cta:active { transform: scale(.98); }
-  .cta svg { width: 15px; height: 15px; }
+  .cta svg { width: 12px; height: 12px; flex: 0 0 auto; }
 
   .empty {
     display: none;
     text-align: center;
-    padding: 38px 18px;
-    background: var(--card);
-    border: 1px dashed var(--line-hi);
+    margin-top: 6px;
+    padding: 36px 18px;
+    background: var(--surface-2);
+    border: 1px dashed var(--line);
     border-radius: var(--radius);
     color: var(--muted);
   }
   .empty.show { display: block; }
-  .empty strong { display: block; color: var(--text); font-size: 16px; margin-bottom: 6px; }
-  .empty span { font-size: 13px; }
+  .empty strong { display: block; color: var(--text); font-size: 15px; margin-bottom: 5px; }
+  .empty span { font-size: 12.5px; }
 
-  /* 하단 */
-  footer {
-    margin-top: 24px;
-    padding: 6px 0 36px;
-    display: grid;
-    gap: 12px;
-  }
-  .yt-btn {
+  /* 함께 많이 본 상품 */
+  .more { margin-top: 22px; }
+  .more .sec-head { margin-top: 0; }
+  .more-scroll {
     display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 1px 1px 6px;
+    margin: 0 -1px;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .more-scroll::-webkit-scrollbar { display: none; }
+  .mini {
+    flex: 0 0 116px;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    transition: transform .15s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .mini:hover { transform: translateY(-2px); }
+  .mini-thumb {
+    position: relative;
+    width: 116px;
+    height: 116px;
+    border-radius: 11px;
+    overflow: hidden;
+    background: var(--surface-2);
+    border: 1px solid var(--line-soft);
+  }
+  .mini-thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .mini-thumb .fallback {
+    position: absolute;
+    inset: 0;
+    display: none;
     align-items: center;
     justify-content: center;
-    gap: 10px;
-    min-height: 52px;
-    border-radius: 16px;
-    background: #1b1e23;
-    border: 1px solid var(--line-hi);
-    color: var(--text);
-    text-decoration: none;
-    font-weight: 800;
-    font-size: 15px;
-    -webkit-tap-highlight-color: transparent;
-    transition: background .15s ease, border-color .15s ease;
+    font-size: 10px;
+    color: var(--dim);
+    text-align: center;
+    padding: 6px;
   }
-  .yt-btn:hover { background: #21252c; border-color: #454e5c; }
-  .yt-btn:active { transform: scale(.99); }
-  .yt-icon {
+  .mini-thumb.broken img { display: none; }
+  .mini-thumb.broken .fallback { display: flex; }
+  .mini-no {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    min-width: 19px;
+    height: 19px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 30px;
-    height: 22px;
-    border-radius: 7px;
-    background: var(--yt);
+    border-radius: 6px;
+    background: rgba(17, 24, 39, .78);
+    color: #fff;
+    font-size: 10.5px;
+    font-weight: 800;
   }
-  .yt-icon svg { width: 12px; height: 12px; fill: #fff; }
-  .yt-btn small { display: block; font-weight: 500; font-size: 12px; color: var(--muted); }
-  .foot-note {
-    margin: 0;
-    text-align: center;
+  .mini-name {
+    margin: 6px 0 0;
     font-size: 11.5px;
+    line-height: 1.32;
+    color: #333B45;
+    font-weight: 600;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .mini-price {
+    margin: 3px 0 0;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--red);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* 하단 유튜브 배너 */
+  .yt-banner {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-top: 22px;
+    padding: 12px 13px;
+    border-radius: 15px;
+    background: var(--red-tint);
+    border: 1px solid #FFD5D6;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: background .15s ease;
+  }
+  .yt-banner:hover { background: #FFEAEA; }
+  .yt-logo {
+    flex: 0 0 auto;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: var(--red);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(229, 37, 40, .28);
+  }
+  .yt-logo svg { width: 17px; height: 17px; fill: #fff; }
+  .yt-copy { min-width: 0; flex: 1 1 auto; }
+  .yt-copy strong {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--text);
+    letter-spacing: -0.02em;
+  }
+  .yt-copy small {
+    display: block;
+    margin-top: 1px;
+    font-size: 11px;
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .yt-go {
+    flex: 0 0 auto;
+    background: var(--red);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 8px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  /* 푸터 */
+  footer {
+    margin-top: 22px;
+    padding: 18px 16px 34px;
+    border-top: 1px solid var(--line-soft);
+    text-align: center;
+  }
+  .foot-note {
+    margin: 0 0 8px;
+    font-size: 11px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+  .foot-fine {
+    margin: 0;
+    font-size: 10.5px;
     line-height: 1.6;
     color: var(--dim);
   }
-  .foot-note .disc { color: var(--muted); }
 
-  @media (max-width: 380px) {
-    .card { grid-template-columns: 94px minmax(0,1fr); gap: 11px; padding: 12px; }
-    .thumb { width: 94px; height: 94px; }
-    .name { font-size: 14.5px; }
-    .price { font-size: 19px; }
-    .avatar { width: 58px; height: 58px; }
+  /* 포커스 링 */
+  a:focus-visible, button:focus-visible, input:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+  }
+  #search:focus-visible { outline: none; }
+
+  @media (min-width: 480px) {
+    .name { font-size: 14px; }
+    .hook { font-size: 12.5px; padding: 8px 9px; }
+    .price { font-size: 20px; }
+    .won { font-size: 14px; }
+    .date-note { font-size: 10.5px; }
+    .cta { font-size: 13.5px; min-height: 40px; }
+    .best-copy h2 { font-size: 22px; }
+  }
+  @media (max-width: 360px) {
+    .grid { gap: 10px 8px; }
+    .brand-pill { display: none; }
+    .cta { font-size: 11.5px; }
+    .name { font-size: 12.5px; }
   }
   @media (prefers-reduced-motion: reduce) {
     * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
@@ -423,175 +731,273 @@
 </head>
 <body>
 
-  <div class="notice" role="note" aria-label="쿠팡 파트너스 고지">
+<div class="app">
+
+  <div class="partner-bar" role="note" aria-label="쿠팡 파트너스 고지">
     이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
   </div>
 
-  <div class="wrap">
-    <header class="hero">
-      <img class="avatar" src="avatar.jpg" alt="최춘삼 할배 캐릭터" width="68" height="68">
-      <div class="hero-text">
-        <p class="eyebrow">오늘의 5픽 · 2026. 12. 18.</p>
-        <h1>최춘삼 할배의<br>오늘의 픽</h1>
-        <p class="sub">1~5만 원대, 겨울에 쓸 만한 것만 골라 왔다.</p>
-      </div>
-    </header>
-
-    <div class="search-box">
-      <div class="search-field" role="search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-          <circle cx="11" cy="11" r="7"></circle>
-          <path d="M20 20l-3.6-3.6"></path>
-        </svg>
-        <input id="search" type="search" inputmode="search" enterkeyhint="search"
-               placeholder="번호(#1~#5) 또는 상품명으로 찾기"
-               aria-label="상품 번호 또는 상품명 검색" autocomplete="off">
-        <button class="clear-btn" id="clearBtn" type="button" aria-label="검색어 지우기">×</button>
-      </div>
-      <div class="chips" role="group" aria-label="번호 빠른 선택">
-        <button class="chip" type="button" data-query="" aria-pressed="true">전체</button>
-        <button class="chip" type="button" data-query="#1" aria-pressed="false">#1</button>
-        <button class="chip" type="button" data-query="#2" aria-pressed="false">#2</button>
-        <button class="chip" type="button" data-query="#3" aria-pressed="false">#3</button>
-        <button class="chip" type="button" data-query="#4" aria-pressed="false">#4</button>
-        <button class="chip" type="button" data-query="#5" aria-pressed="false">#5</button>
-      </div>
+  <header class="brand-bar">
+    <img class="avatar" src="avatar.jpg" alt="최춘삼 할배 캐릭터" width="44" height="44">
+    <div class="brand-text">
+      <p class="brand-kicker">쿠팡 파트너스 추천템</p>
+      <h1>최춘삼 할배의 생활만물상</h1>
     </div>
+    <span class="brand-pill">오늘의 특가</span>
+  </header>
 
-    <div class="result-info" aria-live="polite">
-      <span id="resultText">오늘의 픽 <b>5개</b></span>
-      <span>가격은 2026-12-18 기준</span>
+  <div class="sticky-nav" id="stickyNav">
+    <div class="search-field" role="search">
+      <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle>
+        <path d="M20 20l-3.6-3.6"></path>
+      </svg>
+      <input id="search" type="search" inputmode="search" enterkeyhint="search"
+             placeholder="상품명 또는 번호(#1~#5) 검색"
+             aria-label="상품 번호 또는 상품명 검색" autocomplete="off">
+      <button class="clear-btn" id="clearBtn" type="button" aria-label="검색어 지우기">×</button>
     </div>
+    <div class="chips" role="group" aria-label="카테고리 선택">
+      <button class="chip" type="button" data-cat="all" aria-pressed="true">전체</button>
+      <button class="chip" type="button" data-cat="욕실/청소" aria-pressed="false">욕실/청소</button>
+      <button class="chip" type="button" data-cat="의류/생활" aria-pressed="false">의류/생활</button>
+      <button class="chip" type="button" data-cat="차량/겨울" aria-pressed="false">차량/겨울</button>
+      <button class="chip" type="button" data-cat="책상/사무" aria-pressed="false">책상/사무</button>
+    </div>
+  </div>
 
-    <main class="list" id="list">
+  <main>
+    <section class="best-banner" aria-label="오늘의 베스트 픽">
+      <div class="best-copy">
+        <span class="best-kicker">12.18 오늘의 특가</span>
+        <h2>오늘의 베스트 픽</h2>
+        <p>할배가 직접 고른 1~5만 원대 겨울 생활템 5선</p>
+      </div>
+      <div class="best-seal" aria-hidden="true"><span>BEST</span><b>5</b></div>
+    </section>
 
-      <article class="card" data-no="1" data-keys="보아르 워시스핀c 욕실 무선 미니청소기 화이트 vcl-031wh 욕실 청소기">
+    <div class="sec-head">
+      <div class="sec-head-left">
+        <span class="sec-tag">오늘의 특가</span>
+        <h2>할배가 뽑은 추천템</h2>
+      </div>
+      <span class="result-info" id="resultText" aria-live="polite">전체 <b>5개</b></span>
+    </div>
+    <p class="sec-note">가격은 2026-12-18 기준 · 쿠팡에서 바뀔 수 있어요</p>
+
+    <section class="grid" id="grid" aria-label="오늘의 특가 상품 5선">
+
+      <article class="card" id="pick1" data-no="1" data-cat="욕실/청소" data-keys="보아르 워시스핀c 욕실 무선 미니청소기 화이트 vcl-031wh 욕실 청소기">
         <div class="thumb">
           <img src="https://thumbnail1.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/3555583353453830-1456b489-7b46-44bc-91c3-e7bef6438587.jpg"
-               alt="보아르 워시스핀C 욕실 무선 미니청소기 화이트" width="112" height="112" loading="eager" decoding="async"
+               alt="보아르 워시스핀C 욕실 무선 미니청소기 화이트" width="400" height="400" loading="eager" decoding="async"
                onerror="this.parentNode.classList.add('broken')">
+          <span class="rank">#1</span>
+          <span class="tag tag-red">할배추천</span>
           <div class="fallback">이미지를 불러오지 못했습니다</div>
         </div>
-        <div class="body">
-          <div class="row-top"><span class="rank">#1</span><span class="tag">욕실 청소</span></div>
-          <h2 class="name">보아르 워시스핀C 욕실 무선 미니청소기, 화이트, VCL-031WH</h2>
-          <div class="price-line"><span class="price">24,900</span><span class="won">원</span></div>
-          <p class="price-note">2026-12-18 기준 · 가격은 변동될 수 있음</p>
+        <div class="card-body">
+          <h3 class="name" title="보아르 워시스핀C 욕실 무선 미니청소기, 화이트, VCL-031WH">보아르 워시스핀C 욕실 무선 미니청소기, 화이트, VCL-031WH</h3>
+          <p class="hook">쪼그려 닦지 말고, 쓱 밀어버려!</p>
+          <div class="price-row"><span class="price">24,900<span class="won">원</span></span></div>
+          <p class="date-note">2026-12-18 기준</p>
           <a class="cta" href="https://link.coupang.com/a/jz54u5xqO4" target="_blank" rel="noopener">
-            쿠팡에서 보기
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
+            쿠팡에서 바로보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
           </a>
         </div>
       </article>
 
-      <article class="card" data-no="2" data-keys="풀라스 충전식 보풀제거기 블랙 lr3000 보풀 제거기 니트">
+      <article class="card" id="pick2" data-no="2" data-cat="의류/생활" data-keys="풀라스 충전식 보풀제거기 블랙 lr3000 보풀 제거기 니트 의류">
         <div class="thumb">
           <img src="https://thumbnail10.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/884b/3254d36ae2b3b74f01f240d01f7fe1ff89981a6e6ea738abbc3707cee2fe.jpg"
-               alt="풀라스 충전식 보풀제거기 블랙" width="112" height="112" loading="lazy" decoding="async"
+               alt="풀라스 충전식 보풀제거기 블랙" width="400" height="400" loading="lazy" decoding="async"
                onerror="this.parentNode.classList.add('broken')">
+          <span class="rank">#2</span>
+          <span class="tag tag-blue">겨울필수</span>
           <div class="fallback">이미지를 불러오지 못했습니다</div>
         </div>
-        <div class="body">
-          <div class="row-top"><span class="rank">#2</span><span class="tag">니트 관리</span></div>
-          <h2 class="name">풀라스 충전식 보풀제거기 블랙, LR3000</h2>
-          <div class="price-line"><span class="price">39,880</span><span class="won">원</span></div>
-          <p class="price-note">2026-12-18 기준 · 가격은 변동될 수 있음</p>
+        <div class="card-body">
+          <h3 class="name" title="풀라스 충전식 보풀제거기 블랙, LR3000">풀라스 충전식 보풀제거기 블랙, LR3000</h3>
+          <p class="hook">겨울 니트, 보풀 났다고 버리지 마라!</p>
+          <div class="price-row"><span class="price">39,880<span class="won">원</span></span></div>
+          <p class="date-note">2026-12-18 기준</p>
           <a class="cta" href="https://link.coupang.com/a/jz55Kat2Jg" target="_blank" rel="noopener">
-            쿠팡에서 보기
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
+            쿠팡에서 바로보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
           </a>
         </div>
       </article>
 
-      <article class="card" data-no="3" data-keys="고샤인 차량용 길이조절 성에제거기 눈 브러시 2개 성에 제거기 스크래퍼">
+      <article class="card" id="pick3" data-no="3" data-cat="차량/겨울" data-keys="고샤인 차량용 길이조절 성에제거기 눈 브러시 2개 성에 제거기 스크래퍼 자동차">
         <div class="thumb">
           <img src="https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/7aad/3af22160c24a033eeccce01b765366b013e2252a301925385972994f422f.png"
-               alt="고샤인 차량용 길이조절 성에제거기 눈 브러시 2개" width="112" height="112" loading="lazy" decoding="async"
+               alt="고샤인 차량용 길이조절 성에제거기 눈 브러시 2개" width="400" height="400" loading="lazy" decoding="async"
                onerror="this.parentNode.classList.add('broken')">
+          <span class="rank">#3</span>
+          <span class="tag tag-red">겨울필수</span>
           <div class="fallback">이미지를 불러오지 못했습니다</div>
         </div>
-        <div class="body">
-          <div class="row-top"><span class="rank">#3</span><span class="tag">겨울 차량</span></div>
-          <h2 class="name">고샤인 차량용 길이조절 성에제거기 눈 브러시, 2개</h2>
-          <div class="price-line"><span class="price">15,800</span><span class="won">원</span></div>
-          <p class="price-note">2026-12-18 기준 · 가격은 변동될 수 있음</p>
+        <div class="card-body">
+          <h3 class="name" title="고샤인 차량용 길이조절 성에제거기 눈 브러시, 2개">고샤인 차량용 길이조절 성에제거기 눈 브러시, 2개</h3>
+          <p class="hook">아침에 앞유리 긁느라 손 시리지 마라!</p>
+          <div class="price-row"><span class="price">15,800<span class="won">원</span></span></div>
+          <p class="date-note">2026-12-18 기준</p>
           <a class="cta" href="https://link.coupang.com/a/jz55MDK2sC" target="_blank" rel="noopener">
-            쿠팡에서 보기
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
+            쿠팡에서 바로보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
           </a>
         </div>
       </article>
 
-      <article class="card" data-no="4" data-keys="에코와이드 끼우는 문풍지 창문 틈새막이 m 4개 문풍지 창문 단열">
+      <article class="card" id="pick4" data-no="4" data-cat="의류/생활" data-keys="에코와이드 끼우는 문풍지 창문 틈새막이 m 4개 문풍지 창문 단열">
         <div class="thumb">
           <img src="https://t2a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/stage/manual/06e6a66c-8ab6-413a-81df-0dc187734f29_1793351880720.jpeg"
-               alt="에코와이드 끼우는 문풍지 창문 틈새막이 M 4개" width="112" height="112" loading="lazy" decoding="async"
+               alt="에코와이드 끼우는 문풍지 창문 틈새막이 M 4개" width="400" height="400" loading="lazy" decoding="async"
                onerror="this.parentNode.classList.add('broken')">
+          <span class="rank">#4</span>
+          <span class="tag tag-blue">가성비갑</span>
           <div class="fallback">이미지를 불러오지 못했습니다</div>
         </div>
-        <div class="body">
-          <div class="row-top"><span class="rank">#4</span><span class="tag">틈새 단열</span></div>
-          <h2 class="name">에코와이드 끼우는 문풍지 창문 틈새막이 M, 4개</h2>
-          <div class="price-line"><span class="price">14,600</span><span class="won">원</span></div>
-          <p class="price-note">2026-12-18 기준 · 가격은 변동될 수 있음</p>
+        <div class="card-body">
+          <h3 class="name" title="에코와이드 끼우는 문풍지 창문 틈새막이 M, 4개">에코와이드 끼우는 문풍지 창문 틈새막이 M, 4개</h3>
+          <p class="hook">문틈으로 새는 찬바람, 이걸로 딱 막아!</p>
+          <div class="price-row"><span class="price">14,600<span class="won">원</span></span></div>
+          <p class="date-note">2026-12-18 기준</p>
           <a class="cta" href="https://link.coupang.com/a/jz55M5MaFE" target="_blank" rel="noopener">
-            쿠팡에서 보기
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
+            쿠팡에서 바로보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
           </a>
         </div>
       </article>
 
-      <article class="card" data-no="5" data-keys="luminex 3단 온열조절 데스크 전기 매트 그레이 루미넥스 전기매트 온열매트">
+      <article class="card" id="pick5" data-no="5" data-cat="책상/사무" data-keys="luminex 3단 온열조절 데스크 전기 매트 그레이 루미넥스 전기매트 온열매트 책상">
         <div class="thumb">
           <img src="https://thumbnail8.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/stage/manual/26f0bc73bb2a54321fe18f680125124d74e4e01bd295f448e0ed36ee84d4_1797496583032.png"
-               alt="Luminex 3단 온열조절 데스크 전기 매트 그레이" width="112" height="112" loading="lazy" decoding="async"
+               alt="Luminex 3단 온열조절 데스크 전기 매트 그레이" width="400" height="400" loading="lazy" decoding="async"
                onerror="this.parentNode.classList.add('broken')">
+          <span class="rank">#5</span>
+          <span class="tag tag-red">할배추천</span>
           <div class="fallback">이미지를 불러오지 못했습니다</div>
         </div>
-        <div class="body">
-          <div class="row-top"><span class="rank">#5</span><span class="tag">책상 온열</span></div>
-          <h2 class="name">Luminex 3단 온열조절 데스크 전기 매트, 그레이</h2>
-          <div class="price-line"><span class="price">27,600</span><span class="won">원</span></div>
-          <p class="price-note">2026-12-18 기준 · 가격은 변동될 수 있음</p>
+        <div class="card-body">
+          <h3 class="name" title="Luminex 3단 온열조절 데스크 전기 매트, 그레이">Luminex 3단 온열조절 데스크 전기 매트, 그레이</h3>
+          <p class="hook">손 시린 책상, 이거 하나면 따뜻하다!</p>
+          <div class="price-row"><span class="price">27,600<span class="won">원</span></span></div>
+          <p class="date-note">2026-12-18 기준</p>
           <a class="cta" href="https://link.coupang.com/a/jz55PmQOjI" target="_blank" rel="noopener">
-            쿠팡에서 보기
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
+            쿠팡에서 바로보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
           </a>
         </div>
       </article>
 
-    </main>
+    </section>
 
     <div class="empty" id="empty" role="status">
       <strong>찾는 상품이 없다</strong>
-      <span>번호(1~5)나 상품명 일부를 다시 적어 보거나, 전체 목록으로 돌아가 보거라.</span>
+      <span>다른 카테고리를 골라 보거나, 검색어를 지워 보거라.</span>
     </div>
 
-    <footer>
-      <a class="yt-btn" href="https://www.youtube.com/@choichunsam" target="_blank" rel="noopener">
-        <span class="yt-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
-        </span>
-        <span>유튜브 <span style="color:var(--accent)">@choichunsam</span> 구독하기<small>최춘삼 할배의 오늘의 쇼츠 보러 가기</small></span>
-      </a>
-      <p class="foot-note">
-        <span class="disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span><br>
-        상품명·가격·구성은 2026-12-18 조회 기준이며, 실제 정보는 쿠팡 상품 페이지에서 확인해 주세요.
-      </p>
-    </footer>
-  </div>
+    <section class="more" aria-labelledby="moreTitle">
+      <div class="sec-head">
+        <div class="sec-head-left">
+          <span class="sec-tag hot">HOT</span>
+          <h2 id="moreTitle">함께 많이 본 상품</h2>
+        </div>
+        <span class="result-info">같이 많이 찾은 5선</span>
+      </div>
+      <div class="more-scroll" role="list" aria-label="함께 많이 본 상품 목록">
+        <a class="mini" role="listitem" href="https://link.coupang.com/a/jz54u5xqO4" target="_blank" rel="noopener">
+          <div class="mini-thumb">
+            <img src="https://thumbnail1.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/3555583353453830-1456b489-7b46-44bc-91c3-e7bef6438587.jpg"
+                 alt="보아르 워시스핀C 욕실 무선 미니청소기" width="116" height="116" loading="lazy" decoding="async"
+                 onerror="this.parentNode.classList.add('broken')">
+            <span class="mini-no">1</span>
+            <div class="fallback">이미지 없음</div>
+          </div>
+          <p class="mini-name">보아르 워시스핀C 욕실 무선 미니청소기</p>
+          <p class="mini-price">24,900원</p>
+        </a>
+        <a class="mini" role="listitem" href="https://link.coupang.com/a/jz55Kat2Jg" target="_blank" rel="noopener">
+          <div class="mini-thumb">
+            <img src="https://thumbnail10.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/884b/3254d36ae2b3b74f01f240d01f7fe1ff89981a6e6ea738abbc3707cee2fe.jpg"
+                 alt="풀라스 충전식 보풀제거기 블랙" width="116" height="116" loading="lazy" decoding="async"
+                 onerror="this.parentNode.classList.add('broken')">
+            <span class="mini-no">2</span>
+            <div class="fallback">이미지 없음</div>
+          </div>
+          <p class="mini-name">풀라스 충전식 보풀제거기 블랙</p>
+          <p class="mini-price">39,880원</p>
+        </a>
+        <a class="mini" role="listitem" href="https://link.coupang.com/a/jz55MDK2sC" target="_blank" rel="noopener">
+          <div class="mini-thumb">
+            <img src="https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/7aad/3af22160c24a033eeccce01b765366b013e2252a301925385972994f422f.png"
+                 alt="고샤인 차량용 길이조절 성에제거기 2개" width="116" height="116" loading="lazy" decoding="async"
+                 onerror="this.parentNode.classList.add('broken')">
+            <span class="mini-no">3</span>
+            <div class="fallback">이미지 없음</div>
+          </div>
+          <p class="mini-name">고샤인 차량용 길이조절 성에제거기 2개</p>
+          <p class="mini-price">15,800원</p>
+        </a>
+        <a class="mini" role="listitem" href="https://link.coupang.com/a/jz55M5MaFE" target="_blank" rel="noopener">
+          <div class="mini-thumb">
+            <img src="https://t2a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/stage/manual/06e6a66c-8ab6-413a-81df-0dc187734f29_1793351880720.jpeg"
+                 alt="에코와이드 끼우는 문풍지 4개" width="116" height="116" loading="lazy" decoding="async"
+                 onerror="this.parentNode.classList.add('broken')">
+            <span class="mini-no">4</span>
+            <div class="fallback">이미지 없음</div>
+          </div>
+          <p class="mini-name">에코와이드 끼우는 문풍지 4개</p>
+          <p class="mini-price">14,600원</p>
+        </a>
+        <a class="mini" role="listitem" href="https://link.coupang.com/a/jz55PmQOjI" target="_blank" rel="noopener">
+          <div class="mini-thumb">
+            <img src="https://thumbnail8.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/stage/manual/26f0bc73bb2a54321fe18f680125124d74e4e01bd295f448e0ed36ee84d4_1797496583032.png"
+                 alt="Luminex 3단 온열조절 데스크 전기 매트" width="116" height="116" loading="lazy" decoding="async"
+                 onerror="this.parentNode.classList.add('broken')">
+            <span class="mini-no">5</span>
+            <div class="fallback">이미지 없음</div>
+          </div>
+          <p class="mini-name">Luminex 3단 온열조절 데스크 전기 매트</p>
+          <p class="mini-price">27,600원</p>
+        </a>
+      </div>
+    </section>
+
+    <a class="yt-banner" href="https://www.youtube.com/@choichunsam" target="_blank" rel="noopener">
+      <span class="yt-logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+      </span>
+      <span class="yt-copy">
+        <strong>최춘삼 할배 유튜브 채널</strong>
+        <small>@choichunsam · 오늘의 꿀템 쇼츠 보러 가기</small>
+      </span>
+      <span class="yt-go">구독하기</span>
+    </a>
+  </main>
+
+  <footer>
+    <p class="foot-note">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <p class="foot-fine">상품명·가격·구성은 2026-12-18 조회 기준이며, 실제 정보는 쿠팡 상품 페이지에서 확인해 주세요.<br>© 최춘삼 할배의 생활만물상</p>
+  </footer>
+
+</div>
 
 <script>
 (function () {
   var input = document.getElementById('search');
   var clearBtn = document.getElementById('clearBtn');
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
   var resultText = document.getElementById('resultText');
   var empty = document.getElementById('empty');
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var sticky = document.getElementById('stickyNav');
+  var cat = 'all';
 
   function norm(s) {
-    return (s || '').toLowerCase().replace(/[\s#]/g, '');
+    return (s || '').toLowerCase().replace(/[\s#]/g, '').replace(/번/g, '');
   }
 
   function apply() {
@@ -600,16 +1006,15 @@
     var shown = 0;
 
     cards.forEach(function (card) {
-      var no = card.getAttribute('data-no');
-      var keys = norm(card.getAttribute('data-keys'));
-      var name = norm(card.querySelector('.name').textContent);
+      var inCat = (cat === 'all') || (card.getAttribute('data-cat') === cat);
       var hit;
       if (!q) {
-        hit = true;
+        hit = inCat;
       } else if (/^\d+$/.test(q)) {
-        hit = (no === String(parseInt(q, 10)));
+        hit = inCat && (card.getAttribute('data-no') === String(parseInt(q, 10)));
       } else {
-        hit = name.indexOf(q) !== -1 || keys.indexOf(q) !== -1;
+        var hay = norm(card.querySelector('.name').textContent + ' ' + (card.getAttribute('data-keys') || ''));
+        hit = inCat && hay.indexOf(q) !== -1;
       }
       card.hidden = !hit;
       if (hit) shown++;
@@ -618,24 +1023,12 @@
     clearBtn.classList.toggle('show', raw.length > 0);
     empty.classList.toggle('show', shown === 0);
 
-    if (!raw) {
-      resultText.innerHTML = '오늘의 픽 <b>' + shown + '개</b>';
-    } else {
-      resultText.innerHTML = '검색 결과 <b>' + shown + '개</b>';
-    }
-
-    // 활성 칩 표시
-    var activeQuery = '';
-    if (/^#?[1-5]$/.test(raw.replace(/\s/g, ''))) {
-      activeQuery = '#' + raw.replace(/[^\d]/g, '');
-    } else if (!raw) {
-      activeQuery = '';
-    } else {
-      activeQuery = '__none__';
-    }
-    chips.forEach(function (chip) {
-      chip.setAttribute('aria-pressed', String(chip.getAttribute('data-query') === activeQuery));
-    });
+    var label = raw ? '검색 결과' : (cat === 'all' ? '전체' : cat);
+    resultText.innerHTML = '';
+    resultText.appendChild(document.createTextNode(label + ' '));
+    var b = document.createElement('b');
+    b.textContent = shown + '개';
+    resultText.appendChild(b);
   }
 
   input.addEventListener('input', apply);
@@ -644,13 +1037,23 @@
     apply();
     input.focus();
   });
+
   chips.forEach(function (chip) {
     chip.addEventListener('click', function () {
-      input.value = chip.getAttribute('data-query');
+      cat = chip.getAttribute('data-cat');
+      chips.forEach(function (c) {
+        c.setAttribute('aria-pressed', String(c === chip));
+      });
       apply();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   });
+
+  // 스크롤 시 검색바 그림자
+  function onScroll() {
+    sticky.classList.toggle('is-stuck', window.scrollY > 70);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
 
   apply();
 })();
